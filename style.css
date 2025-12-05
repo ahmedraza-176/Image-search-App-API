@@ -1,0 +1,201 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}body{
+    width: 100%;
+  padding: 10px;
+    height: 100vh;
+    display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-block: 40px;
+  scroll-behavior: smooth;
+   background: linear-gradient(to right, #f0f4f8, #d9e2ec); 
+    color: #333;
+}
+header{
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+}
+header h1{
+    color: #1e3a8a;
+    font-size: 34px;
+}
+.search-contanier{
+    margin-top: 20px;
+    position: relative;
+}
+input{
+    width: 100%;
+    font-size: 18px;
+    padding: 12px 24px;
+    border-radius: 20px;
+    border: none;
+    background: #eee;
+}
+.icon{
+position: absolute;
+right: 10px;
+bottom: 15px;
+color: #777;
+cursor: pointer;
+
+}
+.image-contanier{
+    margin-block: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center ;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.image-contanier img{
+    width: 300px;
+    height: 280px;
+    cursor: pointer;
+}
+.image-div{
+    position: relative;
+
+}
+.overlay{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    transition: height 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.image-div:hover .overlay{
+    height: 100%;
+
+}
+ .image-div .overlay h3{
+    display: none;
+    color: #fff;
+      text-align: center;
+      font-size: 20px;
+ }
+.image-div:hover .overlay h3{
+    display: block;
+  
+
+}
+.load-more-btn{
+    border: none;
+    background-color: #20b2aa;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    display: none;
+
+
+}
+main section{
+    margin: 20px 0 50px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:920px) {
+    header{
+        width: 80%;
+
+    }
+
+    
+    
+}
